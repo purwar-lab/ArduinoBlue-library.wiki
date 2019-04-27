@@ -37,3 +37,5 @@ __```int getSteering()```__ - Returns the steering value of the joystick.
 __```void sendMessage(String text)```__ - Sends the text to the phone as a popup.
 
 __```String getText()```__ - Returns the text that was sent from the app's text box.
+
+# [Troubleshooting](https://sites.google.com/stonybrook.edu/arduinoble/#h.p_pi1v2vAXgkgA)
