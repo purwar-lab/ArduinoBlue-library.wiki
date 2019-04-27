@@ -1,5 +1,5 @@
 # ArduinoBlue-library
-If you're looking for a guided tutorial (beginner friendly), please visit [app website](https://sites.google.com/stonybrook.edu/arduinoble/).
+If you're looking for a guided tutorial (beginner friendly), please visit the [app website](https://sites.google.com/stonybrook.edu/arduinoble/).
 
 This library is designed to work with the ArduinoBlue iOS/Android application.
 
